@@ -131,6 +131,12 @@ Baigan follows structured configurations, where JSON configurations are automati
 * The interface name and the interface method should match the key name of the JSON configuration. For example, to map a `express.feature.enabled` key, Baigan takes the interface name `ExpressFeature` and the interface method `enabled` to map the value.
 
 
+**Note**: Primitives are not supported as return types, as they cannot be null and therefore cannot express a missing configuration value.
+
+> [!CAUTION]
+> Primitives are not supported as return types as they cannot be null and therefore cannot express a missing configuration value.
+> If you use Baigan with Kotlin, it means you need to use nullable primitive types, e.g. `Int?` instead of `Int`.
+
 ### Step 4: Use the configurations
 ```Java
 @Component
