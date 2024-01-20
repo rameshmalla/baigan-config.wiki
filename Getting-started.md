@@ -115,7 +115,7 @@ public class Application {
 ```
 * `@ComponentScan(basePackageClasses = { BaiganSpringContext.class })` loads `BaiganSpringContext`, which, in turn, loads all the necessary Spring beans required by baigan.
 
-* `@ConfigurationServiceScan(basePackages = { "com.foo.configurations" })` scans the provided packages to check for baigan-config interfaces (explained below). baigan uses these interfaces to parse simple JSON configurations into concrete types. In this example, baigan will scan the com.foo.configurations package to identify baigan-config interfaces.
+* `@ConfigurationServiceScan(basePackages = { "com.foo.configurations" })` scans the provided packages to check for baigan-config interfaces (explained below). Baigan uses these interfaces to parse simple JSON configurations into concrete types. In this example, baigan will scan the com.foo.configurations package to identify baigan-config interfaces.
 
 #### Define baigan-config interface
 **ExpressFeature.java**
