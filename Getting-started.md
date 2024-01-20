@@ -125,7 +125,7 @@ public interface ExpressFeature {
     Boolean enabled();
 }
 ```
-Baigan follows structured configurations, where JSON configurations are automatically parsed into a specific type. The @BaiganConfig annotation serves as a hint to Baigan to wire simple JSON configurations to a specific type in the client's application. Configuration interfaces should adhere to specific conventions.
+Baigan follows structured configurations, where JSON configurations are automatically parsed into a specific type. `@BaiganConfig`annotation serves as a hint to Baigan to map simple JSON configurations to a specific type in the client's application. Configuration interfaces should adhere to specific conventions.
 
 * The interface should be annotated with @BaiganConfig.
 * The interface name and the interface method should match the key name of the JSON configuration. For example, to map a `express.feature.enabled` key, Baigan takes the interface name `ExpressFeature` and the interface method `enabled` to map the value.
