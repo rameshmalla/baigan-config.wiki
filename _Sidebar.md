@@ -1,0 +1,6 @@
+* [Home](https://github.com/rameshmalla/baigan-config/wiki)
+* [Getting started](https://github.com/rameshmalla/baigan-config/wiki/Getting-started)
+  * [Integrating baigan-config](https://github.com/rameshmalla/baigan-config/wiki/Getting-started#integrating-baigan-config)
+* [Baigan Conditions](https://github.com/rameshmalla/baigan-config/wiki/Baigan-Conditions)
+  * [Baigan Context](https://github.com/rameshmalla/baigan-config/wiki/Baigan-Conditions#baigan-context)
+  * [Example](https://github.com/rameshmalla/baigan-config/wiki/Baigan-Conditions#example)
