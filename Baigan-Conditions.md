@@ -74,7 +74,7 @@ public class ExpressServiceImpl implements ExpressService {
     @Override
     public void sendShipment(final Shipment shipment) {
         //Initialize context provider with country_code information
-        CustomContextProvider contextProvider = new CustomContextProvider(shipment.getCountryCode());
+        CountryCodeContextProvider contextProvider = new CountryCodeContextProvider(shipment.getCountryCode());
         
         //send the contextProvider as input to evaluate and access the feature flow.
         if (expressFeature.enabled(contextProvider)) {
