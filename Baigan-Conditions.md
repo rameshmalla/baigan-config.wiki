@@ -1,4 +1,3 @@
-# Baigan Conditions
 Frequently, there is a need to automatically enable or disable a feature based on specific conditions, and this is precisely what Biagan Conditions support. As outlined in the [configuration-schema](https://github.com/rameshmalla/baigan-config/wiki/Getting-started#configuration-schema), you can specify the conditions in the `conditionType` that must be satisfied, along with their respective values. 
 
 ### Baigan Context
