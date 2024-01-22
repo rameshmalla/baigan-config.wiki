@@ -85,7 +85,52 @@ public class ExpressServiceImpl implements ExpressService {
 
 ```
 
+Inbuilt Baigan conditions
 
+By default, baigan supports the following conditions which can be used in the configurations
 
+- Equals
+
+```json
+ "conditions": [
+      {
+        "value": true,
+        "conditionType": {
+          "onValue": "3",
+          "type": "Equals"
+        },
+        "paramName": "country_code"
+      }
+    ]
+```
+
+- In
+
+```json
+ "conditions": [
+      {
+        "value": true,
+        "conditionType": {
+          "inValue": [3,4,5],
+          "type": "In"
+        },
+        "paramName": "country_code"
+      }
+    ]
+```
+- EndsWith
+
+```json
+ "conditions": [
+      {
+        "value": true,
+        "conditionType": {
+          "endsWithValue": ["lando"],
+          "type": "EndsWith"
+        },
+        "paramName": "name"
+      }
+    ]
+```
 
 
